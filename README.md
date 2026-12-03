@@ -4,6 +4,8 @@ A CHIP-8 interpreter that runs in the browser.
 
 **Live demo:** https://hexa3.github.io/chipper/
 
+The emulator core grew into Khatam-V's web player: [play Starfall](https://hexa3.github.io/khatam-v/), a RISC-V game console on a Tiny Tapeout chip ([source](https://github.com/hexa3/khatam-v/tree/main/web)).
+
 ## Features
 
 - The full base CHIP-8 instruction set (35 opcodes)
